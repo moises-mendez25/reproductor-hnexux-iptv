@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: rgb(16,67,159);
+    background: linear-gradient(90deg, rgba(16,67,159,1) 0%, rgba(135,76,204,1) 48%, rgba(198,91,207,1) 100%);
+}
+
+.input1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tamInput{
+
+   width: 50%;
+   height: 30px;
+   margin: .5rem
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    padding-top:10px;
+    background-color: #07195290;
+    backdrop-filter: blur(5px);
+    border-bottom: 1px solid #EBF4F6;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 30px;
+}
+
+.content-logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    max-height: 50px;
+    margin-right: 10px; 
+    filter: drop-shadow(0 0 10px rgb(235, 244, 246));
+}
+
+.titulo{
+  
+    color: #EBF4F6;
+    text-align: center; 
+    font-family: Arial Black; 
+    font-weight: bold; 
+    font-size: 60px; 
+    text-transform: uppercase;
+    text-shadow: 0 1px 0 #ddd, 0 2px 0 #ccc, 0 3px 0 #bbb, 0 4px 0 #aaa, 0 5px 0 #acacac, 0 6px 1px rgba(0,0,0,0.1), 0 0 5px rgba(0,0,0,0.1), 0 1px 3px rgba(0,0,0,0.3), 0 3px 5px rgba(0,0,0,0.2), 0 5px 10px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.2), 0 20px 20px rgba(0,0,0,0.15);
+
+}
+
+.cargarIptv {
+
+    font-size: 16px;
+    outline: 0;
+    border: 0;
+    cursor: pointer;
+    will-change: box-shadow,transform;
+    background: radial-gradient( 100% 100% at 100% 0%, #37B7C3 0%, #088395 100% );
+    box-shadow: 0px 0.01em 0.01em rgb(45 35 66 / 40%), 0px 0.3em 0.7em -0.01em rgb(45 35 66 / 30%), inset 0px -0.01em 0px rgb(58 65 111 / 50%);
+    padding: 7px 50px;
+    border-radius: 0.3em;
+    color: #fff;
+    text-shadow: 0 1px 0 rgb(0 0 0 / 40%);
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.contador {
+    max-height: 40px; 
+    margin-top:7%;
+}
+
+.videoContainer{
+    max-width: 80%; 
+    height: 70vh; 
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 30px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+}
+
+#myVideo{
+    width: 100%;
+    height: 102%; 
+}
+
+.tituloh2 {
+    flex-grow: 0; 
+    font-size: 5vh; 
+    margin-top: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; 
+    color: #071952;
+    text-shadow: 4px 3px 3px rgb(85, 85, 85);
+}
+
+footer {
+    background-color: #222;
+    padding: 10px 0;
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+}
+
+@media all and (max-width:760px){
+    .header-container {
+        padding: 10px;
+    }
+    
+    .logo {
+        max-height: 40px;
+    }
+    
+    .titulo {
+        font-size: 6vh; 
+    }
+
+    .contador {
+        max-height: 30px; 
+    }
+    
+
+    .videoContainer{
+        height: 60vh;
+    }
+    
+    .tituloh2 {
+        font-size: 4vh; 
+    }
+    
+}
+
+
+@media all and (max-width:480px){
+
+    .logo {
+        max-height: 30px;
+    }
+    
+    .titulo {
+        font-size: 4vh; 
+    }
+
+    .contador {
+        max-height: 25px; 
+    }
+    
+
+    .videoContainer{
+        height: 50vh;
+    }
+    
+    .tituloh2 {
+        font-size: 3vh; 
+    }
+  
+}
+
+
+@media all and (max-width:312px){
+
+    .logo {
+        max-height: 20px;
+    }
+    
+    .titulo {
+        font-size: 3vh; 
+    }
+
+    .contador {
+        max-height: 20px; 
+    }
+    
+    .tituloh2 {
+        font-size: 2vh; 
+    }
+}

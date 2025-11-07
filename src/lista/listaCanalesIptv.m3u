@@ -1,0 +1,40 @@
+﻿EXTM3U 
+
+
+
+#EXTINF :-1, tvg-name="canal capital"
+https://play.cdn.enetres.net/C99D9A0676F3401589C768D47D31605C021/021/playlist.m3u8
+
+#EXTINF :-1,señal Colombia 
+https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
+
+#EXTINF :-1,avivamiento
+https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8
+
+#EXTINF :-1,eureka
+https://play.cdn.enetres.net/C99D9A0676F3401589C768D47D31605C022/022/playlist.m3u8
+
+#EXTINF :-1,platzi
+https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8
+
+#EXTINF :-1,rcn xtra
+https://latv-rcn-xtra-1-mx.tcl.wurl.tv/playlist.m3u8
+
+#EXTINF :-1,red
+https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
+
+#EXTINF :-1,seo tv peliculas
+https://seo.tv.bo/tv/SEOTV4_HD.m3u8
+
+#EXTINF :-1,canal 1
+https://mdstrm.com/live-stream-playlist/5a5e1c2568b1910913db5fe2.m3u8
+
+#EXTINF :-1, canal capital 
+https://play.cdn.enetres.net/C99D9A0676F3401589C768D47D31605C021/021/playlist.m3u8
+
+#EXTINF :-1,caracol ahora
+https://ythls.armelin.one/channel/UC2Xq2PK-got3Rtz9ZJ32hLQ.m3u8
+
+#EXTINF :-1,caracol
+
+https://hls.tdtcolombiana.com/static/streaming-playlists/hls/b3fd8a3a-de8a-4faf-b4c9-d111db65a049/0.m3u8 
